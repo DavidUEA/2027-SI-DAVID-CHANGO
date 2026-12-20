@@ -2,7 +2,8 @@
 
 Repositorio de trabajo para el desarrollo de la **Guía de Prácticas #01** del Componente Práctico - Experimental de la asignatura **Seguridad Informática** (`UEA-L-UFPTI-015`), carrera de Ingeniería en Telecomunicaciones e Informática, Universidad Estatal Amazónica (UEA).
 
-> **Estado actual del proyecto:** Análisis de la guía completado. **Aún no se ha ejecutado ninguna fase** — pendiente de definir la organización (real o ficticia) sobre la cual se trabajará todo el esquema de seguridad.
+> **Organización seleccionada:** Gobierno Autónomo Descentralizado (GAD) Municipal del Cantón Huamboya — Provincia de Morona Santiago, Ecuador (`https://www.huamboya.gob.ec/`).  
+> **Estado actual del proyecto:** **Entrega 01 en desarrollo/completada** (modelado académico en entorno controlado a partir de información pública institucional; sin pruebas ni escaneos sobre infraestructura real). Entregas 02, 03 y 04 pendientes.
 
 ---
 
@@ -124,16 +125,16 @@ El informe final debe estructurarse siguiendo las orientaciones de la UEA:
 
 ---
 
-## 5. Plan de 4 entregas parciales e incrementales
+## 5. Plan de 4 entregas parciales e incrementales (Estructura EVA)
 
-El proyecto se desarrollará de forma progresiva en **4 entregas incrementales** alineadas con las unidades de la asignatura. Cada entrega cuenta con su propia carpeta y contempla 4 entregables constantes: **documento de avance (formato UEA)**, **evidencias técnicas**, **guion de video** y **diapositivas de presentación**.
+El proyecto se organiza bajo la carpeta padre `entregas/` en **4 entregas incrementales** alineadas con las unidades de la asignatura. Cada entrega cuenta con las subcarpetas estándar **`documento/`**, **`evidencias/`**, **`presentacion/`** y **`guion-video/`**.
 
 | Entrega | Carpeta | Fases de la guía | Enfoque principal |
-| --- | --- | --- | --- |
-| **Entrega 01** | [`entrega-01-fundamentos-y-riesgos/`](./entrega-01-fundamentos-y-riesgos/README.md) | Fases 1, 2 y 3 | Caracterización organizacional, inventario CIA, fundamentos/estándares (ISO 27001/27002, NIST) y matriz de riesgos priorizada. |
-| **Entrega 02** | [`entrega-02-seguridad-web/`](./entrega-02-seguridad-web/README.md) | Fase 4 | Arquitectura web, superficie de ataque, vulnerabilidades OWASP, revisión en entorno controlado y controles de desarrollo seguro. |
-| **Entrega 03** | [`entrega-03-seguridad-bases-de-datos/`](./entrega-03-seguridad-bases-de-datos/README.md) | Fase 5 | Seguridad en bases de datos, control de acceso RBAC, mínimo privilegio, prevención de SQL Injection, respaldos y hardening. |
-| **Entrega 04** | [`entrega-04-redes-integracion-final/`](./entrega-04-redes-integracion-final/README.md) | Fases 6, 7, 8 y 9 | Seguridad en redes LAN e inalámbricas, análisis de tráfico/logs, propuesta integral, informe final UEA, anexos y video final (10–15 min). |
+| :--- | :--- | :--- | :--- |
+| **Entrega 01** | [`entregas/entrega-01-fundamentos-y-riesgos/`](./entregas/entrega-01-fundamentos-y-riesgos/README.md) | Fases 1, 2 y 3 | Caracterización GAD Huamboya (Opción C), inventario CID (`12` activos), estándares (`ISO 27001/27002:2022`, `NIST CSF 2.0`, `CIS v8.1`, `EGSI v3.0`, `LOPDP`), `10` controles y matriz de riesgos `5×5` (`12` riesgos). |
+| **Entrega 02** | [`entregas/entrega-02-seguridad-web/`](./entregas/entrega-02-seguridad-web/README.md) | Fase 4 | Arquitectura web, superficie de ataque, vulnerabilidades OWASP, revisión en laboratorio controlado y controles de desarrollo seguro. |
+| **Entrega 03** | [`entregas/entrega-03-seguridad-bases-de-datos/`](./entregas/entrega-03-seguridad-bases-de-datos/README.md) | Fase 5 | Seguridad en bases de datos, control de acceso RBAC, mínimo privilegio, prevención de SQL Injection, respaldos y hardening. |
+| **Entrega 04** | [`entregas/entrega-04-redes-integracion-final/`](./entregas/entrega-04-redes-integracion-final/README.md) | Fases 6, 7, 8 y 9 | Seguridad en redes LAN e inalámbricas, análisis de tráfico/logs, propuesta integral, informe final UEA, anexos y video final (10–15 min). |
 
 ---
 
@@ -141,32 +142,33 @@ El proyecto se desarrollará de forma progresiva en **4 entregas incrementales**
 
 ```text
 2027-SI-DAVID-CHANGO/
-├── guia/                                  # Guía de Prácticas #01 en PDF
-├── entrega-01-fundamentos-y-riesgos/      # Entrega 1 (Fases 1–3)
-│   ├── README.md                          # Plan y checklist de la Entrega 1
-│   ├── documento/                         # Documento de avance #01 (UEA)
-│   ├── evidencias/                        # Diagramas, inventario y matrices
-│   ├── guion/                             # Guion para video #01
-│   └── diapositivas/                      # Diapositivas de presentación #01
-├── entrega-02-seguridad-web/              # Entrega 2 (Fase 4)
-│   ├── README.md                          # Plan y checklist de la Entrega 2
-│   ├── documento/                         # Documento de avance #02 (UEA)
-│   ├── evidencias/                        # Arquitectura web, capturas OWASP
-│   ├── guion/                             # Guion para video #02
-│   └── diapositivas/                      # Diapositivas de presentación #02
-├── entrega-03-seguridad-bases-de-datos/   # Entrega 3 (Fase 5)
-│   ├── README.md                          # Plan y checklist de la Entrega 3
-│   ├── documento/                         # Documento de avance #03 (UEA)
-│   ├── evidencias/                        # Modelo BD, scripts SQL, capturas
-│   ├── guion/                             # Guion para video #03
-│   └── diapositivas/                      # Diapositivas de presentación #03
-├── entrega-04-redes-integracion-final/    # Entrega 4 Final (Fases 6–9)
-│   ├── README.md                          # Plan y checklist de la Entrega 4
-│   ├── documento/                         # Informe Final Consolidado (UEA)
-│   ├── evidencias/                        # Topología LAN/Wi-Fi, Wireshark, diagrama final
-│   ├── guion/                             # Guion del video final (10–15 min)
-│   └── diapositivas/                      # Diapositivas finales del proyecto
-└── README.md                              # Análisis general de la guía y hoja de ruta
+├── guia/                                           # Guía de Prácticas #01 en PDF
+├── entregas/
+│   ├── entrega-01-fundamentos-y-riesgos/           # Entrega 1 (Fases 1–3) — COMPLETA
+│   │   ├── README.md                               # Índice, espacio de video, etiquetas y rúbrica (10 pts)
+│   │   ├── documento/                              # Informe formal UEA (APA 7 ≤ 5 años)
+│   │   ├── evidencias/                             # Procedencia, inventario CID, Mermaid/.drawio, estándares y matriz 5×5
+│   │   ├── presentacion/                           # 10 diapositivas en formato Marp (16:9)
+│   │   └── guion-video/                            # Guion cronometrado (5–7 min, 650–900 palabras)
+│   ├── entrega-02-seguridad-web/                   # Entrega 2 (Fase 4) — Pendiente
+│   │   ├── README.md
+│   │   ├── documento/
+│   │   ├── evidencias/
+│   │   ├── presentacion/
+│   │   └── guion-video/
+│   ├── entrega-03-seguridad-bases-de-datos/        # Entrega 3 (Fase 5) — Pendiente
+│   │   ├── README.md
+│   │   ├── documento/
+│   │   ├── evidencias/
+│   │   ├── presentacion/
+│   │   └── guion-video/
+│   └── entrega-04-redes-integracion-final/         # Entrega 4 Final (Fases 6–9) — Pendiente
+│       ├── README.md
+│       ├── documento/
+│       ├── evidencias/
+│       ├── presentacion/
+│       └── guion-video/
+└── README.md                                       # Análisis general de la guía y hoja de ruta
 ```
 
 ---
@@ -174,6 +176,6 @@ El proyecto se desarrollará de forma progresiva en **4 entregas incrementales**
 ## 7. Próximos pasos (checklist inicial)
 
 - [ ] Guardar el archivo PDF de la guía dentro de la carpeta `guia/`.
-- [ ] Definir la **organización real o ficticia** (sector, tamaño, departamentos, sistemas, red y necesidades de protección).
-- [ ] Seleccionar el conjunto definitivo de herramientas para las fases prácticas (diagramación, laboratorio web, motor de BD, simulador de red y captura de tráfico).
-- [ ] Iniciar la ejecución incremental comenzando por la **Entrega 01**.
+- [x] Definir la **organización** de estudio: **GAD Municipal del Cantón Huamboya** (Morona Santiago, Ecuador).
+- [x] Desarrollar la **Entrega 01** (documento de avance, evidencias, diagrama, matrices, guion y diapositivas).
+- [ ] Iniciar la **Entrega 02 — Seguridad para Sistemas Web** (en entorno controlado académico).

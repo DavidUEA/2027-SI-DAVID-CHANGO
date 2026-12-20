@@ -1,0 +1,101 @@
+<mxfile host="app.diagrams.net" modified="2026-12-20T18:30:00.000Z" agent="Antigravity" version="24.7.17">
+  <diagram id="gad-huamboya-modelo-academico" name="Modelo Academico GAD Huamboya">
+    <mxGraphModel dx="1420" dy="920" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="930" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="DIAGRAMA GENERAL DEL ENTORNO TECNOLOGICO — GAD MUNICIPAL DEL CANTON HUAMBOYA&#xa;AVISO: MODELO ACADEMICO, NO REPRESENTA LA RED REAL (Actividad 1.5 — Guia de Practicas #01 UEA)" style="text;html=1;strokeColor=#DC2626;strokeWidth=2;fillColor=#0F2942;fontColor=#FFFFFF;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="15" width="1360" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="zone_ext" value="ZONA EXTERNA / INTERNET Y SERVICIOS ESTATALES (Datos publicos + modelo academico)" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#F0F7FF;strokeColor=#2B6CB0;strokeWidth=2;fontStyle=1;fontSize=12;fontColor=#1A365D;" vertex="1" parent="1">
+          <mxGeometry x="20" y="92" width="1360" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="ciudadania" value="Ciudadania y Usuarios Externos&#xa;10.830 hab. (INEC 2022)&#xa;Huamboya y Chiguaza&#xa;Acceso HTTPS a Portal / LOTAIP" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2B6CB0;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="45" y="130" width="275" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="internet" value="INTERNET&#xa;(Enlace ISP Principal + Respaldo Propuesto)" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fillColor=#EBF8FF;strokeColor=#3182CE;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="450" y="122" width="280" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="nube_estado" value="Servicios Estatales / Nube Externa&#xa;- Sistema Quipux (Gestion Documental)&#xa;- Plataforma Gob.ec (Tramites)&#xa;- Webmail Institucional (SPF/DKIM/DMARC)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2B6CB0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="850" y="128" width="330" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="campo" value="Equipos de Campo&#xa;(Obras Publicas / Catastros)&#xa;VPN + MDM (Propuesto)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D69E2E;dashed=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1205" y="128" width="155" height="90" as="geometry" />
+        </mxCell>
+
+        <mxCell id="zone_perim" value="PERIMETRO DE SEGURIDAD Y ZONA DMZ (Modelo academico — sin IPs reales)" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#FFF5F5;strokeColor=#C53030;strokeWidth=2;fontStyle=1;fontSize=12;fontColor=#742A2A;" vertex="1" parent="1">
+          <mxGeometry x="20" y="255" width="1360" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="monitoreo" value="Monitoreo / Logs Centralizado&#xa;(Propuesto: SIEM / Wazuh)&#xa;Trazabilidad y Alertas" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEFCBF;strokeColor=#B7791F;dashed=1;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="45" y="292" width="275" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="firewall" value="Firewall Perimetral + WAF + VPN&#xa;(Control Propuesto / Reforzado)&#xa;Filtrado ACL, IPS/IDS, HTTPS/TLS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FED7D7;strokeColor=#C53030;strokeWidth=2;dashed=1;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="455" y="290" width="270" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="dmz" value="ZONA DMZ — Aplicacion Web Publica&#xa;Portal Institucional: https://www.huamboya.gob.ec&#xa;Modulo Transparencia (LOTAIP) y Enlaces Tramites&#xa;[Control: HTTPS/HSTS, Parches CMS, WAF]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C53030;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="850" y="288" width="510" height="88" as="geometry" />
+        </mxCell>
+
+        <mxCell id="zone_lan" value="RED LAN INSTITUCIONAL MODELADA (~95 USUARIOS INTERNOS) — MODELO ACADEMICO, NO REPRESENTA LA RED REAL" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#F0FFF4;strokeColor=#2F855A;strokeWidth=2;fontStyle=1;fontSize=12;fontColor=#22543D;" vertex="1" parent="1">
+          <mxGeometry x="20" y="410" width="1360" height="430" as="geometry" />
+        </mxCell>
+        <mxCell id="core_sw" value="Router / Switch Core Administrable (Propuesto: Segmentacion VLAN + ACL + Port Security)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C6F6D5;strokeColor=#2F855A;strokeWidth=2;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="260" y="445" width="660" height="44" as="geometry" />
+        </mxCell>
+
+        <mxCell id="vlan10" value="VLAN 10 — Gobernantes y Asesoria&#xa;- Alcaldia y Concejo Municipal&#xa;- Secretaria General&#xa;- Procuraduria Sindica / Comisaria&#xa;(~18 estaciones modeladas)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2F855A;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="45" y="518" width="245" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="vlan20" value="VLAN 20 — Financiero y Catastros&#xa;- Direccion Financiera / Recaudacion&#xa;- Planificacion, Avaluos y Catastros&#xa;- Registro de la Propiedad&#xa;(~28 estaciones | Alta Criticidad)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2F855A;strokeWidth=2;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="315" y="518" width="255" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="vlan30" value="VLAN 30 — Operativo y Apoyo&#xa;- Obras y Servicios Publicos&#xa;- Desarrollo Productivo y Social&#xa;- Talento Humano / Transito / TIC&#xa;(~49 estaciones modeladas)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2F855A;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="595" y="518" width="250" height="118" as="geometry" />
+        </mxCell>
+
+        <mxCell id="wifi" value="VLAN 50 — RED INALAMBRICA (APs)&#xa;- SSID Corporativo: WPA2-Enterprise / WPA3&#xa;- SSID Invitados (Aislado / Sin acceso LAN)&#xa;- WPS deshabilitado y control de cobertura" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAF5FF;strokeColor=#6B46C1;strokeWidth=2;dashed=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="45" y="670" width="380" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="endpoints_sec" value="Controles en Estaciones de Trabajo (Propuestos)&#xa;- Antivirus / EDR Corporativo&#xa;- Retiro de privilegios de administrador local&#xa;- Control de puertos USB y parches automaticos&#xa;- Politicas de contrasenas y capacitacion" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEFCBF;strokeColor=#B7791F;dashed=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="455" y="670" width="390" height="130" as="geometry" />
+        </mxCell>
+
+        <mxCell id="datacenter" value="VLAN 40 — CUARTO TECNICO: SERVIDORES Y BASE DE DATOS&#xa;(Propuesto: Acceso Biometrico + Bitacora + UPS + Climatizacion)" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#EBF4FF;strokeColor=#2B6CB0;strokeWidth=2;fontStyle=1;fontSize=11;fontColor=#1A365D;" vertex="1" parent="1">
+          <mxGeometry x="875" y="510" width="485" height="310" as="geometry" />
+        </mxCell>
+        <mxCell id="srv_apps" value="Servidor de Aplicaciones&#xa;- Global GAD&#xa;- SIGAI&#xa;[RBAC por direccion]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2B6CB0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="895" y="560" width="215" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="srv_auth" value="Servidor de Identidad / Auth&#xa;- Directorio (~95 usuarios)&#xa;- Politicas + MFA (Propuesto)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2B6CB0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="560" width="210" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="db_main" value="Base de Datos Municipal Central&#xa;(Catastros, Financiero, Nomina,&#xa;Datos Personales LOPDP)&#xa;[Cifrado + Minimo Privilegio]" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fillColor=#BEE3F8;strokeColor=#2B6CB0;strokeWidth=2;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="895" y="684" width="215" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="backups" value="Respaldos 3-2-1 (Propuesto)&#xa;- Copia local cifrada&#xa;- Copia offline/externa inmutable&#xa;- Pruebas trimestrales" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEFCBF;strokeColor=#B7791F;dashed=1;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="688" width="210" height="108" as="geometry" />
+        </mxCell>
+
+        <mxCell id="legend" value="MODELO ACADEMICO, NO REPRESENTA LA RED REAL   |   [Borde solido] = Componentes modelados   |   [Borde discontinuo] = Controles propuestos (ISO 27001/27002:2022, NIST CSF 2.0, CIS v8, EGSI v3.0)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2F7;strokeColor=#4A5568;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="860" width="1360" height="46" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e1" edge="1" parent="1" source="ciudadania" target="internet" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;startArrow=classic;strokeWidth=2;strokeColor=#2B6CB0;"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="internet" target="nube_estado" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;startArrow=classic;strokeWidth=2;strokeColor=#2B6CB0;"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="internet" target="firewall" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;startArrow=classic;strokeWidth=2;strokeColor=#C53030;"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="firewall" target="dmz" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;startArrow=classic;strokeWidth=2;strokeColor=#C53030;"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="firewall" target="monitoreo" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;strokeWidth=1.5;dashed=1;strokeColor=#B7791F;"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="firewall" target="core_sw" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;startArrow=classic;strokeWidth=2.5;strokeColor=#2F855A;"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="core_sw" target="vlan10" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;startArrow=classic;strokeWidth=1.5;strokeColor=#2F855A;"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="core_sw" target="vlan20" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;startArrow=classic;strokeWidth=1.5;strokeColor=#2F855A;"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="core_sw" target="vlan30" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;startArrow=classic;strokeWidth=1.5;strokeColor=#2F855A;"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="core_sw" target="datacenter" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;startArrow=classic;strokeWidth=2;strokeColor=#2B6CB0;"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="core_sw" target="wifi" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;startArrow=classic;strokeWidth=1.5;dashed=1;strokeColor=#6B46C1;"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="srv_apps" target="db_main" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;startArrow=classic;strokeWidth=2;strokeColor=#2B6CB0;"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="db_main" target="backups" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;strokeWidth=1.5;dashed=1;strokeColor=#B7791F;"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="campo" target="firewall" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;startArrow=classic;strokeWidth=1.5;dashed=1;strokeColor=#D69E2E;"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

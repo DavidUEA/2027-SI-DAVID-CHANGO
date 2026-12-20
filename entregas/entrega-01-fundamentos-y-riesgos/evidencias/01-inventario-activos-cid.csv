@@ -1,0 +1,13 @@
+ID,Categoria,Activo,Area_Responsable,Confidencialidad,Integridad,Disponibilidad,Promedio_CID,Criticidad,Origen
+ACT-01,Bases de datos,Base de Datos Municipal Central (Global GAD / Financiero y Catastros),Direccion Financiera / Planificacion / TIC,4,4,4,4.00,Critico,Hibrido (Publico + Modelado)
+ACT-02,Informacion sensible,"Datos personales, nomina y expedientes ciudadanos (LOPDP)",Talento Humano / Procuraduria / Registro Propiedad,4,4,3,3.67,Critico,Hibrido (Publico + Modelado)
+ACT-03,Sistemas de autenticacion,"Servidor de Identidad, Directorio y Credenciales",Direccion Administrativa (TIC),4,4,4,4.00,Critico,Modelado academicamente
+ACT-04,Aplicaciones web,Portal Web Institucional (huamboya.gob.ec) y Modulo LOTAIP,Comunicacion Social / TIC,1,4,4,3.00,Alto,Dato publico oficial
+ACT-05,Aplicaciones web,Aplicativos de Gestion Municipal (Global GAD y SIGAI),Direccion Financiera / Administrativa / TIC,4,4,4,4.00,Critico,Hibrido (Publico + Modelado)
+ACT-06,Servicios en la nube,Sistema Documental Quipux y Correo Institucional (Webmail),Secretaria General / TIC,4,4,4,4.00,Critico,Hibrido (Publico + Modelado)
+ACT-07,Servidores,"Servidores Institucionales (Aplicaciones, Archivos y Respaldos)",Direccion Administrativa (TIC),4,4,4,4.00,Critico,Modelado academicamente
+ACT-08,Redes LAN e inalambricas,"Red LAN Institucional (Router, Switches y Cableado)",Direccion Administrativa (TIC),3,4,4,3.67,Critico,Modelado academicamente
+ACT-09,Redes LAN e inalambricas,Red Inalambrica Wi-Fi Municipal (Corporativa e Invitados),Direccion Administrativa (TIC),3,3,3,3.00,Alto,Modelado academicamente
+ACT-10,Equipos informaticos,Estaciones de Trabajo (~85 PCs y ~10 portatiles),Todas las Direcciones / TIC,3,3,3,3.00,Alto,Modelado academicamente
+ACT-11,Dispositivos moviles,"Tablets, smartphones institucionales y equipos GPS de campo",Obras Publicas / Planificacion / Comisaria,3,3,2,2.67,Medio,Modelado academicamente
+ACT-12,Informacion sensible,Archivo de Respaldos (Backups) y Actas del Concejo,Secretaria General / TIC,4,4,4,4.00,Critico,Hibrido (Publico + Modelado)

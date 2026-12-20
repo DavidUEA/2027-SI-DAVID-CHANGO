@@ -54,8 +54,8 @@ Completar la dimensión de **seguridad en redes LAN e inalámbricas** y el **an�
 | --- | --- |
 | `documento/` | **Informe Final Consolidado (Formato UEA)** que unifica los 4 avances + anexos estructurados y enlace al video. |
 | `evidencias/` | Archivos de simulación de red (`.pkt` u otros), tabla comparativa Wi-Fi, capturas de Wireshark/logs, matriz de análisis de paquetes y **diagrama final integral de seguridad**. |
-| `guion/` | **Guion del Video Final (10 a 15 minutos)** con distribución exacta de tiempos para cubrir los 9 temas obligatorios de la sección 9.2. |
-| `diapositivas/` | **Presentación Final Consolidada** para la exposición/grabación del proyecto completo. |
+| `guion-video/` | **Guion del Video Final (10 a 15 minutos)** con distribución exacta de tiempos para cubrir los 9 temas obligatorios de la sección 9.2. |
+| `presentacion/` | **Presentación Final Consolidada (Marp)** para la exposición/grabación del proyecto completo. |
 
 ---
 

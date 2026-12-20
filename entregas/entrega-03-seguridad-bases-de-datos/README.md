@@ -42,8 +42,8 @@ Diseñar, implementar/demostrar y documentar los controles de seguridad para la 
 | --- | --- |
 | `documento/` | **Documento de Avance #03** (actualización incremental del informe UEA integrando la Fase 5, resultados de pruebas en BD, conclusiones parciales y bibliografía APA 7ma. ed.). |
 | `evidencias/` | Diagrama ER / modelo de BD, scripts SQL (usuarios, roles, permisos, consultas preparadas, backup/restore), capturas de ejecución y tabla de controles de BD. |
-| `guion/` | **Guion de video #03** para presentar el esquema de control de acceso, la prevención de SQL Injection y las pruebas de respaldo/auditoría. |
-| `diapositivas/` | **Diapositivas #03** para exponer el avance de seguridad en bases de datos. |
+| `guion-video/` | **Guion de video #03** para presentar el esquema de control de acceso, la prevención de SQL Injection y las pruebas de respaldo/auditoría. |
+| `presentacion/` | **Presentación Marp #03** para exponer el avance de seguridad en bases de datos. |
 
 ---
 

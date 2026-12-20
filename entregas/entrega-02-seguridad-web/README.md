@@ -40,8 +40,8 @@ Analizar la seguridad de la **aplicación web** asociada a la organización defi
 | --- | --- |
 | `documento/` | **Documento de Avance #02** (actualización incremental del informe UEA incorporando la Fase 4, resultados de laboratorio web, actualización de conclusiones y nuevas referencias APA 7ma. ed.). |
 | `evidencias/` | Diagrama de arquitectura web, mapa de superficie de ataque, capturas de OWASP ZAP / Burp / DevTools sobre el laboratorio controlado y checklist OWASP. |
-| `guion/` | **Guion de video #02** enfocado en explicar la arquitectura web, los hallazgos del laboratorio controlado y los controles de desarrollo seguro. |
-| `diapositivas/` | **Diapositivas #02** para presentar el análisis y resultados de seguridad web. |
+| `guion-video/` | **Guion de video #02** enfocado en explicar la arquitectura web, los hallazgos del laboratorio controlado y los controles de desarrollo seguro. |
+| `presentacion/` | **Presentación Marp #02** para exponer el análisis y resultados de seguridad web. |
 
 ---
 
