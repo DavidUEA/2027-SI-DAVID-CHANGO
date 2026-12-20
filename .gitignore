@@ -1,0 +1,25 @@
+# Graphify — cachés locales y artefactos regenerables
+# (Se mantienen versionados graphify-out/graph.json y graphify-out/GRAPH_REPORT.md
+#  junto con el merge driver registrado en .gitattributes)
+graphify-out/cache/
+graphify-out/.graphify_*
+graphify-out/manifest.json
+graphify-out/graph.html
+
+# Python / entornos virtuales
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Archivos temporales de Office (Word, PowerPoint, Excel)
+~$*.docx
+~$*.pptx
+~$*.xlsx
+*.tmp
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
